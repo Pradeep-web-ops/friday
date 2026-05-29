@@ -1,0 +1,132 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND IMAGE */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("https://images.unsplash.com/photo-1562813733-b31f71025d54?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") no-repeat center/cover;
+}
+
+/* OVERLAY */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 0;
+}
+
+/* FORM */
+form {
+    position: relative;
+    z-index: 1;
+
+    width: 420px;   /* 🔥 smaller and cleaner */
+    padding: 30px;
+
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;   /* 🔥 single column */
+    gap: 15px;
+}
+
+/* TITLE */
+form h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* LABEL */
+label {
+    font-size: 13px;
+    color: #ddd;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 10px;
+
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.4);
+    background: transparent;
+    color: white;
+
+    outline: none;
+}
+
+/* PLACEHOLDER */
+input::placeholder {
+    color: #ccc;
+}
+
+/* ERROR */
+.error {
+    color: #ff4d4d;
+    font-size: 20px;
+}
+
+/* GENDER */
+form div:nth-child(8) {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* RADIO COLOR */
+input[type="radio"] {
+    accent-color: #1e90ff;
+}
+
+/* BUTTONS */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+
+    background: #1e90ff;
+    color: white;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background: #0b6edc;
+}
+
+/* BUTTON ALIGN */
+form div:nth-last-child(2) {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* LINK */
+a {
+    color: #00d4ff;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    form {
+        width: 90%;
+    }
+}

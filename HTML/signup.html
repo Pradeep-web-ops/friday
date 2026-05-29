@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/signup.css">
+</head>
+<body>
+    <center>
+    <form action="" id="form">
+        <h1>Signup Form</h1>
+        <div>
+            <label for="user">Username</label>
+            <input type="text" placeholder="enter username" id="user">
+            <span id="uerror" class="error"></span>
+        </div>
+        <div>
+            <label for="pass">Password</label>
+            <input type="text" placeholder="enter password" id="pass">
+            <span id="perror" class="error"></span>
+        </div>
+        <div>
+            <label for="cpass">Confirm password</label>
+            <input type="text" placeholder="confirm password" id="cpass">
+            <span id="cperror" class="error"></span>
+        </div>
+        <div>
+            <label for="mail">Email</label>
+            <input type="text" placeholder="enter email id" id="mail">
+            <span id="merror" class="error"></span>
+        </div>
+        <div>
+            <label for="num">Number</label>
+            <input type="text" placeholder="enter number" id="num">
+            <span id="nerror" class="error"></span>
+        </div>
+        <div>
+            <label for="date">DOB</label>
+            <input type="date" placeholder="enter your date" id="date">
+            <span id="derror" class="error"></span>
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <input type="radio" id="gender" name="gender" value="male">Male
+            <input type="radio" id="gender" name="gender" value="female">Female
+            <input type="radio" id="gender" name="gender" value="others">Others
+            <span id="gerror"></span>
+        </div>
+        <div>
+            <button>Signup</button>
+            <button>Cancel</button>
+        </div>
+        <div>
+            Already have an account <a href="../HTML/login.html">Login</a> 
+        </div>
+    </form>
+    </center>
+
+
+
+    <script src="../JS/signup.js"></script>
+</body>
+</html>
